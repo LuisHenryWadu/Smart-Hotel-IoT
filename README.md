@@ -10,7 +10,7 @@
 
 ## Project Overview
 
-The **Smart Hotel IoT & Monitoring System** explores two common hotel operations challenges: unnecessary electricity consumption and inefficient housekeeping workflows caused by **False Make Up Room (False MUR)** events.
+This project explores two common hotel operations challenges: unnecessary electricity consumption and inefficient housekeeping workflows caused by **False Make Up Room (False MUR)** events.
 
 The prototype uses an **ESP32** with local sensing and a **finite state machine (FSM)** to estimate room occupancy. Its relay can respond locally without waiting for a server-side decision. The broader system architecture uses MQTT telemetry and a K3s-based backend for time-series collection, housekeeping notifications through Telegram, monitoring in Grafana, and batch analysis using Apache Spark.
 
